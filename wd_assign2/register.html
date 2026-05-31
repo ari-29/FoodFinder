@@ -1,0 +1,91 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodFinder - Register</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<header>
+    <h1>FoodFinder</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="recommend.html">Recommendations</a></li>
+            <li><a href="register.html" class="active">Register</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+            <li><a href="bill.html">Bill Calculator</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section>
+
+    <h2>Create Your Account</h2>
+
+    <p>
+        Register to receive personalised restaurant recommendations and faster reservations.
+    </p>
+
+    <form id="registerForm">
+
+        <label>Username</label>
+        <input type="text" id="username" required />
+
+        <label>Email</label>
+        <input type="email" id="email" required />
+
+        <label>Phone Number</label>
+        <input type="text" id="phone" required />
+
+        <label>Password</label>
+        <input type="password" id="password" required />
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" required />
+
+        <label>Gender</label>
+        <div>
+            <input type="radio" name="gender" value="Male" required /> Male
+            <input type="radio" name="gender" value="Female" /> Female
+        </div>
+
+        <label>Dietary Preferences</label>
+        <select id="dietary">
+            <option value="">Select</option>
+            <option>Vegan</option>
+            <option>Halal</option>
+            <option>None</option>
+        </select>
+
+        <label>Country / Region</label>
+        <input type="text" id="country" required />
+
+        <button type="submit">Register</button>
+
+        <p id="registerError" class="error"></p>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 FoodFinder. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
+```

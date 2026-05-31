@@ -1,0 +1,120 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodFinder - Reservation</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<header>
+    <h1>FoodFinder</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="recommend.html">Recommendations</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="reservation.html" class="active">Reservation</a></li>
+            <li><a href="bill.html">Bill Calculator</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section>
+
+    <h2>Make a Reservation</h2>
+
+    <p>
+        Reserve your table in advance and secure your dining experience in just a few steps.
+    </p>
+
+    <form id="reservationForm"
+          method="POST"
+          action="http://mercury.swin.edu.au/it000000/cos10005/regtest.php">
+
+        <label>Full Name</label>
+        <input type="text" id="fullName" required />
+
+        <label>Email Address</label>
+        <input type="email" id="reservationEmail" required />
+
+        <label>Phone Number</label>
+        <input type="text" id="reservationPhone" required />
+
+        <label>Restaurant</label>
+        <select id="restaurantSelect" required>
+            <option value="">Select a restaurant</option>
+            <option value="Green Delight">Green Delight</option>
+            <option value="Spice Garden">Spice Garden</option>
+            <option value="Prime Steakhouse">Papou's Greek Home</option>
+            <option value="Sakura Dining">Kazumi's</option>
+            <option value="Fiesta Grill">Fiesta Grill</option>
+        </select>
+
+        <label>Reservation Date</label>
+        <input type="date" id="reservationDate" required />
+
+        <label>Reservation Time</label>
+        <input type="time" id="reservationTime" required />
+
+        <label>Number of People</label>
+        <input type="number" id="people" min="1" required />
+
+        <label>Special Requests</label>
+        <textarea id="requests"></textarea>
+
+        <label>Deposit Amount</label>
+        <input type="text" id="deposit" readonly />
+
+        <label>Payment Method</label>
+        <select id="paymentMethod" required>
+            <option value="">Select</option>
+            <option value="voucher">Voucher</option>
+            <option value="online">Online Payment</option>
+        </select>
+
+        <div id="voucherSection" style="display:none;">
+            <label>Voucher Code</label>
+            <input type="text" id="voucherCode" />
+        </div>
+
+        <div id="cardSection" style="display:none;">
+            <label>Credit Card Number</label>
+            <input type="text" id="cardNumber" />
+        </div>
+
+        <label>Billing Email</label>
+        <input type="email" id="billingEmail" />
+
+        <div>
+            <input type="checkbox" id="sameEmail" />
+            <label for="sameEmail">Same as reservation email</label>
+        </div>
+
+        <button type="submit">Confirm Reservation</button>
+
+        <p id="reservationError" class="error"></p>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 FoodFinder. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
+```

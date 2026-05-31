@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodFinder - Recommendations</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<header>
+    <h1>FoodFinder</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="recommend.html" class="active">Recommendations</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+            <li><a href="bill.html">Bill Calculator</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<section>
+
+    <h2>Find Your Perfect Restaurant</h2>
+
+    <p>
+        Tell us your preferences and we will recommend the best restaurants ranked by suitability.
+    </p>
+
+    <form id="recommendForm">
+
+        <label>Dietary Preference</label>
+        <select id="diet">
+            <option value="">Select</option>
+            <option value="vegan">Vegan</option>
+            <option value="halal">Halal</option>
+            <option value="none">None</option>
+        </select>
+
+        <label>Budget</label>
+        <select id="budget">
+            <option value="">Select</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+
+        <label>Dining Purpose</label>
+        <select id="purpose">
+            <option value="">Select</option>
+            <option value="family">Family</option>
+            <option value="date">Date</option>
+            <option value="business">Business</option>
+        </select>
+
+        <button type="button" onclick="recommendRestaurant()">
+            Get Recommendations
+        </button>
+
+    </form>
+
+    <div id="recommendationResult"></div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 FoodFinder. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
